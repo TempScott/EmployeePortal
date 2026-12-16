@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":289,"text":"Digital"},{"start":1480,"text":"digital harassment can occur through a variety of mediums."},{"start":5050,"text":"The digital realm includes social media,"},{"start":7969,"text":"texts,"},{"start":8729,"text":"virtual meetings,"},{"start":9649,"text":"and instant messaging."},{"start":11289,"text":"All of these are also potential methods that"},{"start":13530,"text":"could be used to sexually harass another."},{"start":16409,"text":"Behaviors that would fall into the digital category"},{"start":19031,"text":"include things such as emailing a sexual joke"},{"start":21659,"text":"or image to your coworkers,"},{"start":23489,"text":"making a sexual comment about your coworker on social media,"},{"start":26690,"text":"or repeatedly texting your employee,"},{"start":28809,"text":"asking them out for dinner"},{"start":30450,"text":"even after they've informed you that they're not interested."}]}]};
+    window.globalLoadJsAsset('story_content/5lQdIwJbC90_transcripts.js', JSON.stringify(data));
+})();

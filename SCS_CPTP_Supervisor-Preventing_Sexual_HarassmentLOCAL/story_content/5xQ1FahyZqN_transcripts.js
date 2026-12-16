@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":610,"text":"It's not enough to just know"},{"start":2849,"text":"what sexual harassment is."},{"start":4969,"text":"It's important that you understand"},{"start":7289,"text":"your responsibilities as a supervisor."},{"start":10430,"text":"You play a key role in preventing and addressing sexual harassment"},{"start":15039,"text":"by ensuring your staff is aware of their responsibilities,"},{"start":18741,"text":"understanding how to appropriately respond to complaints,"},{"start":22510,"text":"and promptly reporting claims of sexual harassment."},{"start":26389,"text":"Perhaps if we take a closer look at what happened at Patties"},{"start":29750,"text":"we can try to understand"},{"start":31440,"text":"what went wrong."}]}]};
+    window.globalLoadJsAsset('story_content/5xQ1FahyZqN_transcripts.js', JSON.stringify(data));
+})();

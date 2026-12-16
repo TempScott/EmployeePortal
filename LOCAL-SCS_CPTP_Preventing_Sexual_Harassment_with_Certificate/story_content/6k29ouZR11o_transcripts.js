@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":129,"text":"Those are the two best ways that you can intervene"},{"start":2891,"text":"if you are a bystander who witnesses sexual harassment."},{"start":6570,"text":"If you happen to be friends with the harasser,"},{"start":8890,"text":"there is a 3rd intervention method you might want to explore."},{"start":12489,"text":"You could speak with them about their"},{"start":14051,"text":"behavior and point out that it's inappropriate."},{"start":16610,"text":"However,"},{"start":17479,"text":"this is not a good idea if you do not have a friendly relationship with the harasser,"},{"start":21809,"text":"as it could escalate the situation"},{"start":24090,"text":"or put you in danger."}]}]};
+    window.globalLoadJsAsset('story_content/6k29ouZR11o_transcripts.js', JSON.stringify(data));
+})();

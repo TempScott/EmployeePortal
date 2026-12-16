@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":250,"text":"Be mindful of your physical environment."},{"start":2930,"text":"What is in your office or work area?"},{"start":4969,"text":"Is there anything that you have displayed"},{"start":7289,"text":"that could be offensive to a coworker?"},{"start":9369,"text":"This could be a picture,"},{"start":10369,"text":"a poster,"},{"start":11369,"text":"or even a figurine on your desk."},{"start":13850,"text":"If it could potentially offend someone,"},{"start":15810,"text":"it has no place in the work environment."},{"start":18680,"text":"Lastly,"},{"start":19520,"text":"be mindful of what you say and do."},{"start":22399,"text":"Remember,"},{"start":23270,"text":"if you ever have a question about whether or not you should do or say something,"},{"start":27780,"text":"then it's probably best to not do or say it."},{"start":30799,"text":"After all,"},{"start":31840,"text":"sexual harassment prevention starts with you."}]}]};
+    window.globalLoadJsAsset('story_content/6ShgI2hnpVG_transcripts.js', JSON.stringify(data));
+})();

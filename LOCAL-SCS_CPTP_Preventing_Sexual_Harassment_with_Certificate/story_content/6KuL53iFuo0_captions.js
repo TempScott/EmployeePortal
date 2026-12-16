@@ -1,0 +1,1 @@
+window.globalLoadJsAsset('story_content/6KuL53iFuo0_captions.js', {"captions":[{"langCode":"en-US","data":"WEBVTT%0D%0A%0D%0ANOTE%0D%0AKind:%20captions%0D%0ASource:%20Articulate%20Closed%20Captions%20Editor%0D%0ASource%20Version:%203.104.35448.0%0D%0A%0D%0A00:00:00.219%20--%3E%2000:00:02.890%0D%0AThis%20tab%20allows%20you%20to%20navigate%20through%20the%20course.%0D%0A%0D%0A"}]})

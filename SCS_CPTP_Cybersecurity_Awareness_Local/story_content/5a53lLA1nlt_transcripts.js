@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":33,"text":"Narrator: As a state employee, your responsibility\r\nextends beyond your day-to-day role."},{"start":5533,"text":"You're entrusted with safeguarding\r\nsensitive information"},{"start":8633,"text":"that our citizens rely on us to protect."},{"start":11467,"text":"The security of your organization's\r\ndata is in"},{"start":14101,"text":"your hands, and failure is not an option."},{"start":17500,"text":"Your mission, should you choose to accept\r\nit, will require you"},{"start":21201,"text":"to: Recognize the cyber threats\r\ninfiltrating your organization's defenses."},{"start":27233,"text":"Demonstrate judgment"},{"start":28801,"text":"neutralizing potential attacks."},{"start":31534,"text":"Implement strategies to defend your\r\nsystems and fortify critical information."},{"start":37200,"text":"If you choose to accept\r\nthis mission, click “OK.”"}]}]};
+    window.globalLoadJsAsset('story_content/5a53lLA1nlt_transcripts.js', JSON.stringify(data));
+})();

@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":90,"text":"I'm sure someone else will say something."},{"start":2369,"text":"You cannot assume that this will be the case."},{"start":4889,"text":"This is referred to as the bystander effect."},{"start":8470,"text":"Research has shown"},{"start":9770,"text":"that the more people who witness a distressing or emergency type event,"},{"start":14130,"text":"the more diffused the responsibility becomes"},{"start":16899,"text":"and the less likely someone will intervene"},{"start":19450,"text":"or report the incident."},{"start":21379,"text":"Don't fall into that trap."},{"start":23379,"text":"If you see something,"},{"start":25010,"text":"do something."}]}]};
+    window.globalLoadJsAsset('story_content/5WV1BysZDdH_transcripts.js', JSON.stringify(data));
+})();

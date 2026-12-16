@@ -1,0 +1,1 @@
+window.globalLoadJsAsset('story_content/6IJRMwpZrNp_captions.js', {"captions":[{"langCode":"en-US","data":"WEBVTT%0D%0A%0D%0ANOTE%0D%0AKind:%20captions%0D%0ASource:%20Articulate%20Closed%20Captions%20Editor%0D%0ASource%20Version:%203.105.35604.0%0D%0A%0D%0A00:00:00.075%20--%3E%2000:00:02.061%0D%0AEmma:%20%22You\'ve%20saved%20me.%20%20I%20was%20panicking!%22%0D%0A%0D%0A"}]})

@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":79,"text":"At this point,"},{"start":730,"text":"you may be asking yourself,"},{"start":2569,"text":"how do I know if something I do could be considered sexual harassment?"},{"start":6210,"text":"The quick and easy answer is,"},{"start":7530,"text":"if you are questioning it,"},{"start":9130,"text":"then it is best not to say or do it."},{"start":11069,"text":"Again,"},{"start":12050,"text":"not only must you manage your own behavior,"},{"start":14649,"text":"but you also have a responsibility to ensure"},{"start":16851,"text":"that your workplace remains free of harassment."},{"start":19889,"text":"Why is that?"},{"start":21649,"text":"it's the right thing to do,"},{"start":23409,"text":"why should you worry about the behavior of others?"},{"start":25889,"text":"You cannot control what other people do."},{"start":27370,"text":"Why should you care?"},{"start":29020,"text":"The answer to this question lies in the impact"},{"start":32229,"text":"that sexual harassment has."}]}]};
+    window.globalLoadJsAsset('story_content/5Ypy26gI2se_transcripts.js', JSON.stringify(data));
+})();

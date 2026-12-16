@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":990,"text":"Even with the most thorough training,"},{"start":3519,"text":"employees may unintentionally make jokes or comments"},{"start":7039,"text":"that others could find offensive."},{"start":9560,"text":"Supervisors must be vigilant in identifying any inappropriate behaviors"},{"start":14439,"text":"that can contribute to a hostile work environment."},{"start":17799,"text":"This involves not only responding to complaints,"},{"start":21229,"text":"but also being proactive"},{"start":23120,"text":"in observing interactions among employees."},{"start":26299,"text":"Should you observe an employee saying or doing"},{"start":28820,"text":"something that could be taken as offensive,"},{"start":31139,"text":"it is your responsibility"},{"start":32740,"text":"to counsel them"},{"start":33860,"text":"and to prevent the conduct"},{"start":35580,"text":"from reoccurring."}]}]};
+    window.globalLoadJsAsset('story_content/60Zid8qVBB1_transcripts.js', JSON.stringify(data));
+})();

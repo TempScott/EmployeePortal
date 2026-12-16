@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":33,"text":"Narrator: As a state employee,"},{"start":1501,"text":"safeguarding your organization\r\nand its data is crucial"},{"start":5467,"text":"to protecting the safety of citizens\r\nacross the state."},{"start":9200,"text":"Each day presents an opportunity to learn,"},{"start":12233,"text":"just as it offers hackers new ways\r\nto compromise you and your organization"},{"start":17233,"text":"at a high cost that can impact everyone\r\nin different ways."},{"start":21433,"text":"In a world that constantly evolves,\r\nit's vital to stay vigilant"},{"start":25534,"text":"and respond quickly to threats\r\nthat seek to undermine your community."},{"start":30233,"text":"Educating your team builds awareness\r\nand ensures protection."},{"start":34933,"text":"Remember, failure is not an option:"},{"start":38033,"text":"protect your organization, \r\nprotect the citizens,"},{"start":41533,"text":"and most importantly \r\nprotect yourself."}]}]};
+    window.globalLoadJsAsset('story_content/6IjvW52wnAn_transcripts.js', JSON.stringify(data));
+})();

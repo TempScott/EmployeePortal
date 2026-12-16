@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":170,"text":"You could be the one that sets the example for your workplace."},{"start":3599,"text":"Think about it."},{"start":4809,"text":"If everyone just took a second"},{"start":6889,"text":"to analyze their behavior before acting,"},{"start":9409,"text":"then we could potentially eradicate sexual harassment from the workplace."},{"start":13250,"text":"But it starts with you"},{"start":14930,"text":"monitoring yourself and your actions,"},{"start":17569,"text":"supporting your coworkers,"},{"start":18969,"text":"and standing up for what you know is right."},{"start":22729,"text":"You could be the pebble that starts the ripple effect of change."}]}]};
+    window.globalLoadJsAsset('story_content/60D6kZKa6Fz_transcripts.js', JSON.stringify(data));
+})();

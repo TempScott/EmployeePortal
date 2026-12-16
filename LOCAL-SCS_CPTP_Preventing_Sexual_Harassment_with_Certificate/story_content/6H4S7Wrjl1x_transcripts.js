@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":9,"text":"You're in your agency's break room,"},{"start":1879,"text":"eating your lunch."},{"start":3210,"text":"Teresa is sitting there by herself reading a book when Michael enters the room"},{"start":7010,"text":"and walks over to her table."},{"start":8369,"text":"He sits down and begins to talk with her."},{"start":10449,"text":"You're trying not to eavesdrop,"},{"start":11810,"text":"but after a few minutes,"},{"start":12890,"text":"you hear Michael say something overtly sexual to Teresa."},{"start":15689,"text":"You immediately recognize that this could be sexual harassment"},{"start":18850,"text":"and have decided to intervene."},{"start":21090,"text":"Choose an option"},{"start":22139,"text":"and see how it plays out."}]}]};
+    window.globalLoadJsAsset('story_content/6H4S7Wrjl1x_transcripts.js', JSON.stringify(data));
+})();
